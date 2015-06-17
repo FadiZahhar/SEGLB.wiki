@@ -13,7 +13,7 @@ http://www.bechtel.com/projects/# ) ;
 ```
 regarding the projects, the alphabetical list on the side will be replaced by tabs that will show "All Projects" and then sorted by country (the projects will be sorted in alphabetical order within these main categories) with an eventual search bar that will be added at the top once all the data has been entered;
 **the "Careers" page will have a similar field box for applications as Fadi showed us in the attachment;**
-the "Network" map will be modified either to show the MENA and West African region only in blue and white, or be completely changed to a Google Map format (this will be decided once we receive a sample from Fadi);
+the "Network" map will be modified either to show the MENA and West African region only in blue and white, or **be completely changed to a Google Map format (this will be decided once we receive a sample from Fadi)**;
 the pages' blue opacity should be reduced to keep the colour from distracting the visitor.
  I think that covers the main points we have discussed; if I have left anything out, please add it to the thread.
 
